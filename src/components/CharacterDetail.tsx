@@ -37,13 +37,11 @@ export default function CharacterDetail({ character, onBack, prefersReducedMotio
             className="relative flex h-64 w-64 flex-shrink-0 items-center justify-center overflow-hidden rounded-full border-8 shadow-xl md:h-96 md:w-96"
             style={{ backgroundColor: character.color, borderColor: "white" }}
           >
-            <div className="absolute inset-0 bg-white/20" aria-hidden />
-            {/* TODO: replace with Gemini-generated portrait */}
-            <span className="font-display relative z-10 px-4 text-center text-2xl font-bold text-ink/60">
-              {character.name} Portrait
-              <br />
-              Placeholder
-            </span>
+            <img
+              src={`/portraits/${character.id}-portrait.webp`}
+              alt={`${character.name} the ${character.animal} — watercolour portrait`}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
           </motion.div>
 
           <div className="flex-1 text-center md:text-left">

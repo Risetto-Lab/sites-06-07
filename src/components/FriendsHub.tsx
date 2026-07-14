@@ -50,12 +50,12 @@ export default function FriendsHub() {
               className="group relative flex h-[30vh] w-full flex-col items-center justify-center"
               style={{ backgroundColor: char.color }}
             >
-              <div className="mb-4 flex h-24 w-24 items-center justify-center rounded-full border-4 border-white bg-white/30 shadow-lg">
-                <span className="px-2 text-center text-sm font-bold text-ink/70">
-                  {char.name}
-                  <br />
-                  Silhouette
-                </span>
+              <div className="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-white bg-white/30 shadow-lg">
+                <img
+                  src={`/portraits/${char.id}-portrait.webp`}
+                  alt=""
+                  className="h-full w-full object-cover"
+                />
               </div>
               <h2 className="font-display text-3xl font-bold text-ink">{char.name}</h2>
               <div className="mt-1 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-ink/80">
@@ -131,12 +131,12 @@ export default function FriendsHub() {
                   style={{ left: `${i * 33.33 + 16.67}%` }}
                   aria-label={`Explore ${char.name} the ${char.animal}`}
                 >
-                  <div className="relative mb-6 flex h-32 w-32 items-center justify-center overflow-hidden rounded-full border-4 border-white bg-white/30 shadow-lg md:h-44 md:w-44">
-                    <div className="px-2 text-center font-bold text-ink/70">
-                      {char.name}
-                      <br />
-                      Silhouette
-                    </div>
+                  <div className="relative mb-6 h-32 w-32 overflow-hidden rounded-full border-4 border-white bg-white/30 shadow-lg md:h-44 md:w-44">
+                    <img
+                      src={`/portraits/${char.id}-portrait.webp`}
+                      alt=""
+                      className="h-full w-full object-cover"
+                    />
                   </div>
                   <h2 className="font-display mb-2 text-4xl font-bold text-ink md:text-5xl">
                     {char.name}

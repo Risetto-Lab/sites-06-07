@@ -150,11 +150,12 @@ export default function GuidePage() {
         <section className="mt-10">
           <h2 className="font-display text-xl font-bold text-ink">Assets</h2>
           <p className="mt-2 text-ink/70">
-            Colouring-card line art and character portraits are CSS/SVG placeholder blocks, to be
-            replaced with Gemini-generated illustrations following the series style lock (A4
-            300&nbsp;DPI PDFs for the downloads, WebP thumbnails for the cards). The email capture
-            posts to Formspree — endpoint still a TODO in <Code>src/lib/characters.ts</Code> — so
-            the funnel is not live yet.
+            Character portraits (hub circles and detail pages) are Gemini-generated watercolour
+            illustrations following the series style lock, served as WebP (~60&nbsp;KB each) from{" "}
+            <Code>/portraits</Code>. Colouring-card line art is still a CSS placeholder, to be
+            replaced with line-art versions (A4 300&nbsp;DPI PDFs for the downloads, WebP
+            thumbnails for the cards). The email capture posts to Formspree — endpoint still a
+            TODO in <Code>src/lib/characters.ts</Code> — so the funnel is not live yet.
           </p>
         </section>
 
