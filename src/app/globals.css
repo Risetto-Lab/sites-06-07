@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f5f2;
+  --ink: #3d2b1f;
+  --milo: #e8863a;
+  --nia: #c9a9d9;
+  --theo: #d9b36a;
+  --panel: #ffffff;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-milo: var(--milo);
+  --color-nia: var(--nia);
+  --color-theo: var(--theo);
+  --color-panel: var(--panel);
+  --font-display: var(--font-fredoka);
+  --font-body: var(--font-quicksand);
+}
+
+* {
+  scrollbar-color: var(--nia) var(--bg);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 3px solid var(--milo);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Paper cutout edge mask (colouring landing) */
+.torn-edge {
+  clip-path: polygon(
+    0% 2%, 5% 0%, 10% 3%, 15% 0%, 20% 2%, 25% 0%, 30% 3%, 35% 0%, 40% 2%,
+    45% 0%, 50% 3%, 55% 0%, 60% 2%, 65% 0%, 70% 3%, 75% 0%, 80% 2%, 85% 0%,
+    90% 3%, 95% 0%, 100% 2%, 100% 98%, 95% 100%, 90% 97%, 85% 100%, 80% 98%,
+    75% 100%, 70% 97%, 65% 100%, 60% 98%, 55% 100%, 50% 97%, 45% 100%, 40% 98%,
+    35% 100%, 30% 97%, 25% 100%, 20% 98%, 15% 100%, 10% 97%, 5% 100%, 0% 98%
+  );
+}
+
+.craft-table-pattern {
+  background-image: radial-gradient(var(--theo) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.15;
+}
+
+/* CSS 3D flip utilities (character hub) */
+.perspective-1000 { perspective: 1000px; }
+.preserve-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--nia); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--milo); }
