@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Heart } from "lucide-react";
 import { theme, BOOKS_URL } from "@/lib/characters";
+import { FEELINGS_GARDEN_URL } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -16,6 +17,14 @@ export default function Footer() {
           <Link href="/friends" className="transition-colors hover:text-white">
             Meet the Friends
           </Link>
+          <a
+            href={FEELINGS_GARDEN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            Feelings Garden
+          </a>
           <Link href="/guide" className="transition-colors hover:text-white">
             Guide
           </Link>
